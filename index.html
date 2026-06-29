@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>إثمار أبها العقارية | تسويق واستشارات وتطوير عقاري في أبها</title>
+<meta name="description" content="إثمار أبها العقارية — مكتب متخصص في التسويق العقاري والاستشارات وبيع وشراء العقار وإدارة الأملاك والتطوير في أبها، حي سلطان. تقييم 4.7." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#F7F6F3;
+  --ink:#1A2233;
+  --ink-soft:#4a5468;
+  --navy:#243149;
+  --gold:#B89150;
+  --gold-2:#C9A24B;
+  --line:rgba(26,34,51,.12);
+  --white:#ffffff;
+  --shadow:0 18px 50px -20px rgba(26,34,51,.28);
+  --shadow-sm:0 8px 26px -14px rgba(26,34,51,.22);
+  --r:16px;
+  --max:1180px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Tajawal',system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+h1,h2,h3{line-height:1.25;font-weight:800;color:var(--ink)}
+.serif{font-family:'Playfair Display',serif;font-weight:600}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+.eyebrow{
+  font-size:.8rem;font-weight:700;letter-spacing:.16em;
+  color:var(--gold);text-transform:uppercase;margin-bottom:14px;
+  display:inline-flex;align-items:center;gap:10px;
+}
+.eyebrow::before{content:"";width:30px;height:2px;background:var(--gold)}
+.sec{padding:96px 0;position:relative}
+.sec-head{max-width:680px;margin:0 auto 56px;text-align:center}
+.sec-head h2{font-size:clamp(1.9rem,4.4vw,2.8rem);position:relative;display:inline-block}
+.sec-head h2::after{
+  content:"";display:block;width:64px;height:3px;
+  background:linear-gradient(90deg,var(--gold),var(--gold-2));
+  margin:18px auto 0;border-radius:2px;
+}
+.sec-head p{color:var(--ink-soft);margin-top:18px;font-size:1.05rem}
+
+/* PRELOADER */
+#pre{
+  position:fixed;inset:0;z-index:9999;background:var(--bg);
+  display:flex;align-items:center;justify-content:center;flex-direction:column;gap:20px;
+  transition:opacity .5s ease;
+}
+#pre .pl-logo{font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--navy);letter-spacing:.04em}
+#pre .pl-bar{width:120px;height:3px;background:var(--line);border-radius:3px;overflow:hidden}
+#pre .pl-bar span{display:block;height:100%;width:40%;background:linear-gradient(90deg,var(--gold),var(--gold-2));border-radius:3px;animation:plmove 1.1s ease-in-out infinite}
+@keyframes plmove{0%{margin-right:-40%}100%{margin-right:100%}}
+
+/* HEADER */
+header{
+  position:fixed;top:0;right:0;left:0;z-index:900;
+  transition:background .35s ease,box-shadow .35s ease,padding .35s ease;
+  padding:20px 0;
+}
+header.scrolled{background:rgba(247,246,243,.92);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line);padding:13px 0}
+.nav{display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1.18rem;color:var(--ink)}
+.brand .mark{
+  width:42px;height:42px;border-radius:11px;display:grid;place-items:center;flex:none;
+  background:linear-gradient(140deg,var(--navy),#33425f);color:#fff;
+  font-family:'Playfair Display',serif;font-size:1.15rem;box-shadow:var(--shadow-sm);
+}
+.brand small{display:block;font-size:.72rem;font-weight:500;color:var(--gold);letter-spacing:.02em}
+.navlinks{display:flex;align-items:center;gap:30px}
+.navlinks a{font-weight:500;color:var(--ink-soft);font-size:.97rem;position:relative;transition:color .25s}
+.navlinks a::after{content:"";position:absolute;right:0;bottom:-6px;width:0;height:2px;background:var(--gold);transition:width .3s}
+.navlinks a:hover{color:var(--ink)}
+.navlinks a:hover::after{width:100%}
+.btn{
+  display:inline-flex;align-items:center;gap:9px;cursor:pointer;border:none;
+  font-family:inherit;font-weight:700;font-size:.97rem;
+  padding:13px 26px;border-radius:50px;transition:transform .25s,box-shadow .25s,background .25s;
+}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold-2));color:#fff;box-shadow:0 10px 26px -10px rgba(184,145,80,.7)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 16px 34px -10px rgba(184,145,80,.85)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{transform:translateY(-2px);box-shadow:var(--shadow-sm)}
+.btn-ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+.burger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px}
+.burger span{width:25px;height:2.5px;background:var(--ink);border-radius:2px;transition:.3s}
+.burger.x span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.burger.x span:nth-child(2){opacity:0}
+.burger.x span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+
+/* MOBILE MENU */
+.menu{
+  position:fixed;top:0;bottom:0;right:0;left:auto;width:74%;max-width:320px;
+  transform:translateX(106%);transition:transform .4s cubic-bezier(.4,0,.2,1);
+  background:var(--white);z-index:950;box-shadow:-20px 0 50px -20px rgba(26,34,51,.4);
+  padding:90px 30px 40px;display:flex;flex-direction:column;gap:6px;
+}
+.menu.open{transform:translateX(0)}
+.menu a{padding:14px 6px;font-weight:600;font-size:1.08rem;color:var(--ink);border-bottom:1px solid var(--line)}
+.menu a:last-of-type{border:none}
+.menu .btn{margin-top:18px;justify-content:center}
+.overlay{position:fixed;inset:0;background:rgba(26,34,51,.45);opacity:0;visibility:hidden;transition:.35s;z-index:940}
+.overlay.show{opacity:1;visibility:visible}
+
+/* HERO */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;animation:kenburns 22s ease-in-out infinite alternate}
+@keyframes kenburns{from{transform:scale(1.04)}to{transform:scale(1.16) translateY(-1.5%)}}
+.hero-bg::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(105deg,rgba(247,246,243,.97) 0%,rgba(247,246,243,.9) 38%,rgba(247,246,243,.55) 70%,rgba(247,246,243,.18) 100%);
+}
+.hero-inner{position:relative;z-index:2;width:100%}
+.hero-content{max-width:640px}
+.hero .eyebrow{margin-bottom:18px}
+.hero h1{font-size:clamp(2.3rem,6vw,4.1rem);line-height:1.12;letter-spacing:-.01em}
+.hero h1 .accent{color:var(--gold);font-family:'Playfair Display',serif;font-style:italic;font-weight:600}
+.hero p.lead{font-size:clamp(1.05rem,2.2vw,1.28rem);color:var(--ink-soft);margin:24px 0 36px;max-width:540px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.scroll-hint{position:absolute;bottom:30px;right:50%;transform:translateX(50%);z-index:3;color:var(--ink-soft);font-size:.8rem;display:flex;flex-direction:column;align-items:center;gap:8px;opacity:.7}
+.scroll-hint .dot{width:24px;height:38px;border:2px solid var(--ink-soft);border-radius:14px;position:relative}
+.scroll-hint .dot::after{content:"";position:absolute;top:7px;right:50%;transform:translateX(50%);width:4px;height:7px;background:var(--gold);border-radius:3px;animation:scrolldot 1.6s infinite}
+@keyframes scrolldot{0%{opacity:0;top:7px}40%{opacity:1}80%{opacity:0;top:18px}100%{opacity:0}}
+
+/* TRUST BAR */
+.trust{background:var(--navy);color:#fff;padding:0}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.trust-item{padding:30px 18px;text-align:center;border-left:1px solid rgba(255,255,255,.1)}
+.trust-item:last-child{border-left:none}
+.trust-item .t-top{font-size:1.5rem;font-weight:800;color:var(--gold-2);display:flex;align-items:center;justify-content:center;gap:7px}
+.trust-item .t-sub{font-size:.9rem;color:rgba(255,255,255,.72);margin-top:4px}
+.star{color:var(--gold-2)}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:60px;align-items:center}
+.about-text .eyebrow{margin-bottom:14px}
+.about-text h2{font-size:clamp(1.8rem,4vw,2.6rem)}
+.about-text h2 .u{position:relative;display:inline-block}
+.about-text h2 .u::after{content:"";position:absolute;right:0;bottom:2px;width:100%;height:9px;background:rgba(184,145,80,.28);z-index:-1}
+.about-text p{color:var(--ink-soft);margin-top:18px;font-size:1.04rem}
+.about-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.about-pills span{background:var(--white);border:1px solid var(--line);padding:9px 16px;border-radius:50px;font-size:.9rem;font-weight:600;color:var(--navy)}
+.about-img{position:relative}
+.about-img .frame{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/5}
+.about-img .frame img{width:100%;height:100%;object-fit:cover;transition:transform .9s ease}
+.about-img:hover .frame img{transform:scale(1.06)}
+.about-img .badge{
+  position:absolute;bottom:-22px;right:-18px;background:#fff;border-radius:16px;
+  box-shadow:var(--shadow);padding:18px 22px;border-top:3px solid var(--gold);
+}
+.about-img .badge b{font-size:1.7rem;color:var(--navy);display:block;font-family:'Playfair Display',serif}
+.about-img .badge small{color:var(--ink-soft);font-size:.82rem}
+
+/* SERVICES */
+.services{background:linear-gradient(180deg,#fff 0%,#f3f1ec 100%)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.svc{
+  background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:34px 28px;
+  transition:transform .35s,box-shadow .35s,border-color .35s;position:relative;overflow:hidden;
+}
+.svc::before{content:"";position:absolute;top:0;right:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold-2));transition:width .4s}
+.svc:hover{transform:translateY(-7px);box-shadow:var(--shadow);border-color:transparent}
+.svc:hover::before{width:100%}
+.svc .ic{
+  width:58px;height:58px;border-radius:14px;display:grid;place-items:center;margin-bottom:20px;
+  background:linear-gradient(140deg,rgba(184,145,80,.14),rgba(201,162,75,.08));color:var(--gold);
+}
+.svc .ic svg{width:28px;height:28px}
+.svc h3{font-size:1.22rem;margin-bottom:10px}
+.svc p{color:var(--ink-soft);font-size:.96rem}
+
+/* GALLERY */
+.gal-note{text-align:center;color:var(--ink-soft);font-size:.86rem;margin-top:-38px;margin-bottom:42px}
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:14px}
+.gal-item{position:relative;overflow:hidden;border-radius:14px;cursor:pointer}
+.gal-item img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.gal-item::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(36,49,73,.6));opacity:0;transition:.4s}
+.gal-item .cap{position:absolute;bottom:14px;right:16px;color:#fff;font-weight:700;font-size:.98rem;z-index:2;opacity:0;transform:translateY(8px);transition:.4s}
+.gal-item:hover img{transform:scale(1.09)}
+.gal-item:hover::after,.gal-item:hover .cap{opacity:1;transform:translateY(0)}
+.gal-item.big{grid-column:span 2;grid-row:span 2}
+.gal-item.wide{grid-column:span 2}
+
+/* WHY */
+.why{background:var(--navy);color:#fff}
+.why .sec-head h2{color:#fff}
+.why .sec-head p{color:rgba(255,255,255,.7)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.why-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:var(--r);padding:36px 30px;transition:.35s}
+.why-card:hover{background:rgba(255,255,255,.07);transform:translateY(-5px)}
+.why-card .num{font-family:'Playfair Display',serif;font-size:2.4rem;color:var(--gold-2);margin-bottom:14px}
+.why-card h3{color:#fff;font-size:1.25rem;margin-bottom:10px}
+.why-card p{color:rgba(255,255,255,.72);font-size:.97rem}
+
+/* TESTIMONIALS */
+.test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.test{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:32px 28px;position:relative;transition:.35s;box-shadow:var(--shadow-sm)}
+.test:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.test .q{font-family:'Playfair Display',serif;font-size:3rem;color:rgba(184,145,80,.28);line-height:.6;height:24px}
+.test p{color:var(--ink-soft);font-size:1rem;margin:16px 0 18px}
+.test .stars{color:var(--gold-2);font-size:.95rem;letter-spacing:2px}
+.test .who{font-weight:700;color:var(--navy);font-size:.92rem;margin-top:10px}
+
+/* LOCATION */
+.loc-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:stretch}
+.loc-info{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:40px;box-shadow:var(--shadow-sm)}
+.loc-info h3{font-size:1.5rem;margin-bottom:8px}
+.loc-row{display:flex;gap:14px;align-items:flex-start;padding:18px 0;border-bottom:1px solid var(--line)}
+.loc-row:last-child{border:none}
+.loc-row .ri{width:42px;height:42px;border-radius:11px;flex:none;display:grid;place-items:center;background:rgba(184,145,80,.12);color:var(--gold)}
+.loc-row .ri svg{width:20px;height:20px}
+.loc-row b{display:block;color:var(--ink);font-size:1rem}
+.loc-row span{color:var(--ink-soft);font-size:.92rem}
+.loc-map{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow-sm);min-height:380px;border:1px solid var(--line)}
+.loc-map iframe{width:100%;height:100%;border:0;min-height:380px;filter:grayscale(.2)}
+
+/* BOOK */
+.book{background:linear-gradient(160deg,#f3f1ec,#eceae4)}
+.book-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:50px;align-items:center}
+.book-copy .eyebrow{margin-bottom:14px}
+.book-copy h2{font-size:clamp(1.9rem,4.4vw,2.7rem)}
+.book-copy p{color:var(--ink-soft);margin-top:18px;font-size:1.05rem}
+.book-copy .pts{margin-top:26px;display:flex;flex-direction:column;gap:14px}
+.book-copy .pts div{display:flex;gap:12px;align-items:center;font-weight:600;color:var(--navy)}
+.book-copy .pts svg{width:22px;height:22px;color:var(--gold);flex:none}
+.form{background:#fff;border-radius:20px;padding:38px;box-shadow:var(--shadow);border-top:4px solid var(--gold)}
+.form .fg{margin-bottom:18px}
+.form label{display:block;font-weight:700;font-size:.88rem;margin-bottom:8px;color:var(--ink)}
+.form input,.form select,.form textarea{
+  width:100%;padding:13px 16px;border:1.5px solid var(--line);border-radius:12px;
+  font-family:inherit;font-size:.98rem;color:var(--ink);background:#fbfbf9;transition:border-color .25s,box-shadow .25s;
+}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(184,145,80,.15)}
+.form textarea{resize:vertical;min-height:92px}
+.form .btn{width:100%;justify-content:center;margin-top:6px;font-size:1.05rem;padding:16px}
+.form .hint{font-size:.8rem;color:var(--ink-soft);text-align:center;margin-top:14px}
+
+/* FOOTER */
+footer{background:#10151f;color:#cfd4dd;padding:64px 0 30px}
+.foot-top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:44px}
+.foot-brand .brand{color:#fff;margin-bottom:16px}
+.foot-brand p{color:rgba(255,255,255,.6);font-size:.95rem;max-width:330px}
+.foot-col h4{color:#fff;font-size:1rem;margin-bottom:18px}
+.foot-col a{display:block;color:rgba(255,255,255,.62);padding:6px 0;font-size:.93rem;transition:color .25s}
+.foot-col a:hover{color:var(--gold-2)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:26px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;font-size:.86rem;color:rgba(255,255,255,.5)}
+.foot-bottom a{color:var(--gold-2);font-weight:600}
+
+/* FLOATING WA */
+.fab{
+  position:fixed;bottom:24px;left:24px;z-index:800;width:60px;height:60px;border-radius:50%;
+  background:#25D366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.6);
+  transition:transform .3s;animation:fabpulse 2.4s infinite;
+}
+.fab:hover{transform:scale(1.1)}
+.fab svg{width:32px;height:32px;fill:#fff}
+@keyframes fabpulse{0%{box-shadow:0 12px 30px -8px rgba(37,211,102,.6),0 0 0 0 rgba(37,211,102,.45)}70%{box-shadow:0 12px 30px -8px rgba(37,211,102,.6),0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 12px 30px -8px rgba(37,211,102,.6),0 0 0 0 rgba(37,211,102,0)}}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}.rv.d4{transition-delay:.4s}.rv.d5{transition-delay:.5s}
+
+/* RESPONSIVE */
+@media(max-width:980px){
+  .navlinks{display:none}
+  .burger{display:flex}
+  .header-cta{display:none}
+  .about-grid,.loc-grid,.book-grid{grid-template-columns:1fr;gap:40px}
+  .svc-grid,.why-grid,.test-grid{grid-template-columns:1fr 1fr}
+  .about-img{max-width:440px;margin:0 auto}
+}
+@media(max-width:680px){
+  .sec{padding:70px 0}
+  .trust-grid{grid-template-columns:1fr 1fr}
+  .trust-item:nth-child(2){border-left:none}
+  .trust-item:nth-child(1),.trust-item:nth-child(2){border-bottom:1px solid rgba(255,255,255,.1)}
+  .svc-grid,.why-grid,.test-grid{grid-template-columns:1fr}
+  .gal-grid{grid-template-columns:1fr 1fr;grid-auto-rows:150px}
+  .gal-item.big{grid-column:span 2;grid-row:span 1}
+  .foot-top{grid-template-columns:1fr;gap:30px}
+  .form{padding:26px}
+  .hero-cta{flex-direction:column}
+  .hero-cta .btn{justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="pre">
+  <div class="pl-logo">إثمار أبها</div>
+  <div class="pl-bar"><span></span></div>
+</div>
+
+<!-- HEADER -->
+<header id="header">
+  <div class="wrap nav">
+    <a href="#home" class="brand">
+      <span class="mark">إ</span>
+      <span>إثمار أبها<small>للخدمات العقارية</small></span>
+    </a>
+    <nav class="navlinks">
+      <a href="#about">عن المكتب</a>
+      <a href="#services">خدماتنا</a>
+      <a href="#gallery">العقارات</a>
+      <a href="#why">لماذا إثمار</a>
+      <a href="#location">الموقع</a>
+    </nav>
+    <a href="#book" class="btn btn-gold header-cta">اطلب استشارة</a>
+    <button class="burger" id="burger" aria-label="القائمة"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="overlay" id="overlay"></div>
+<nav class="menu" id="menu">
+  <a href="#about">عن المكتب</a>
+  <a href="#services">خدماتنا</a>
+  <a href="#gallery">العقارات</a>
+  <a href="#why">لماذا إثمار</a>
+  <a href="#testimonials">آراء العملاء</a>
+  <a href="#location">الموقع والدوام</a>
+  <a href="#book" class="btn btn-gold">اطلب استشارة</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"><img src="assets/img/arch-02.jpg" alt="عقارات حديثة في أبها" /></div>
+  <div class="hero-inner">
+    <div class="wrap hero-content">
+      <span class="eyebrow rv">أبها · حي سلطان</span>
+      <h1 class="rv d1">شريكك الموثوق في <span class="accent">السوق العقاري</span> بأبها</h1>
+      <p class="lead rv d2">إثمار أبها العقارية — تسويق واستشارات وبيع وشراء وإدارة أملاك وتطوير. نخدمك بمصداقية ومعرفة دقيقة بسوق عسير.</p>
+      <div class="hero-cta rv d3">
+        <a href="#book" class="btn btn-gold">اطلب استشارة</a>
+        <a href="#services" class="btn btn-ghost">تعرّف على خدماتنا</a>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint"><div class="dot"></div><span>اكتشف المزيد</span></div>
+</section>
+
+<!-- TRUST BAR -->
+<section class="trust">
+  <div class="wrap">
+    <div class="trust-grid">
+      <div class="trust-item"><div class="t-top"><span class="star">★</span> 4.7</div><div class="t-sub">تقييم العملاء</div></div>
+      <div class="trust-item"><div class="t-top">أبها</div><div class="t-sub">حي سلطان</div></div>
+      <div class="trust-item"><div class="t-top">تسويق واستشارات</div><div class="t-sub">حلول عقارية متكاملة</div></div>
+      <div class="trust-item"><div class="t-top">إدارة وتطوير</div><div class="t-sub">للأملاك والمشاريع</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="sec" id="about">
+  <div class="wrap about-grid">
+    <div class="about-text">
+      <span class="eyebrow rv">عن المكتب</span>
+      <h2 class="rv d1">خبرة عقارية تخدم <span class="u">سوق أبها</span></h2>
+      <p class="rv d2">في إثمار أبها العقارية نقدّم خدمات عقارية متكاملة لأهالي أبها ومنطقة عسير. نعمل بمصداقية وشفافية، ونرافق عملاءنا في كل خطوة — من تسويق العقار وعرضه على الباحثين الجادّين، إلى الاستشارة قبل البيع أو الشراء، وحتى إدارة الأملاك وتطويرها.</p>
+      <p class="rv d3">نؤمن أن القرار العقاري الناجح يبدأ بمعلومة صحيحة ومشورة أمينة. لذلك نركّز على فهم احتياجك الفعلي وتقديم الخيار المناسب لك، بمعرفة محلية دقيقة بأحياء أبها وأسعار السوق.</p>
+      <div class="about-pills rv d4">
+        <span>تسويق عقاري</span>
+        <span>استشارات</span>
+        <span>بيع وشراء</span>
+        <span>إدارة أملاك</span>
+        <span>تطوير</span>
+      </div>
+    </div>
+    <div class="about-img rv d2">
+      <div class="frame"><img src="assets/img/villa-03.jpg" alt="فيلا سكنية" /></div>
+      <div class="badge"><b>4.7 ★</b><small>ثقة عملائنا في أبها</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="sec services" id="services">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">ماذا نقدّم</span>
+      <h2>خدماتنا العقارية</h2>
+      <p>منظومة خدمات متكاملة تغطي رحلتك العقارية بالكامل في أبها.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc rv d1">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg></div>
+        <h3>التسويق العقاري</h3>
+        <p>عرض عقارك بشكل احترافي والوصول إلى الباحثين الجادّين عبر قنوات تسويق فعّالة ومدروسة.</p>
+      </div>
+      <div class="svc rv d2">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3a4 4 0 0 1 4 4c0 2-1.5 3-2.5 4S12 17 12 17"/><circle cx="12" cy="20.5" r=".6" fill="currentColor"/></svg></div>
+        <h3>الاستشارات العقارية</h3>
+        <p>مشورة أمينة قبل البيع أو الشراء أو الاستثمار، مبنية على معرفة دقيقة بسوق أبها وعسير.</p>
+      </div>
+      <div class="svc rv d3">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16v13H4z"/><path d="M4 7l4-3h8l4 3"/><path d="M9 20v-6h6v6"/></svg></div>
+        <h3>البيع والشراء</h3>
+        <p>نرافقك في إتمام صفقة البيع أو الشراء بثقة وشفافية، من التفاوض حتى التوثيق.</p>
+      </div>
+      <div class="svc rv d1">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18"/><path d="M5 21V8l7-4 7 4v13"/><path d="M9 21v-5h6v5"/><path d="M9 11h.01M15 11h.01"/></svg></div>
+        <h3>إدارة الأملاك</h3>
+        <p>إدارة عقاراتك وأملاكك باحترافية — متابعة، صيانة، وتحصيل — لتطمئن على استثمارك.</p>
+      </div>
+      <div class="svc rv d2">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 20h20"/><path d="M5 20V9l5-3 5 3v11"/><path d="M15 20v-7l4-2 0 9"/><path d="M8 12h.01M8 16h.01"/></svg></div>
+        <h3>التطوير العقاري</h3>
+        <p>رؤية وتنفيذ لمشاريع تطوير عقاري تضيف قيمة حقيقية للأرض والمبنى في أبها.</p>
+      </div>
+      <div class="svc rv d3">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>متابعة وخدمة سريعة</h3>
+        <p>سرعة في الرد وإنجاز المعاملات، مع متابعة مستمرة حتى تحقيق هدفك العقاري.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="sec" id="gallery">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">من السوق العقاري</span>
+      <h2>نخدم كل أنواع العقار</h2>
+    </div>
+    <p class="gal-note rv">صور توضيحية للقطاع العقاري — فلل، شقق، مكاتب وأراضٍ — تعكس نطاق خدماتنا.</p>
+    <div class="gal-grid">
+      <div class="gal-item big rv"><img src="assets/img/villa-01.jpg" alt="فيلا سكنية"/><span class="cap">فلل سكنية</span></div>
+      <div class="gal-item rv d1"><img src="assets/img/arch-05.jpg" alt="مبنى حديث"/><span class="cap">مبانٍ حديثة</span></div>
+      <div class="gal-item rv d2"><img src="assets/img/int-01.jpg" alt="تصميم داخلي"/><span class="cap">إنتيريور</span></div>
+      <div class="gal-item rv d1"><img src="assets/img/villa-02.jpg" alt="فيلا"/><span class="cap">عقار سكني</span></div>
+      <div class="gal-item rv d2"><img src="assets/img/office-02.jpg" alt="مساحة مكتبية"/><span class="cap">مكاتب تجارية</span></div>
+      <div class="gal-item wide rv d3"><img src="assets/img/arch-04.jpg" alt="أفق مدينة"/><span class="cap">مواقع وأراضٍ</span></div>
+      <div class="gal-item rv d1"><img src="assets/img/int-02.jpg" alt="تصميم داخلي"/><span class="cap">تشطيبات</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="sec why" id="why">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">قيمتنا</span>
+      <h2>لماذا إثمار أبها</h2>
+      <p>ثلاثة أسباب تجعلنا الخيار الموثوق لتعاملك العقاري في أبها.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card rv d1">
+        <div class="num">01</div>
+        <h3>مصداقية وشفافية</h3>
+        <p>نتعامل بأمانة ووضوح في كل صفقة، ونقدّم المشورة الصادقة حتى لو لم تكن في مصلحتنا المباشرة.</p>
+      </div>
+      <div class="why-card rv d2">
+        <div class="num">02</div>
+        <h3>سرعة في الإنجاز</h3>
+        <p>ردّ سريع ومتابعة دقيقة لمعاملاتك، لتصل إلى هدفك العقاري دون تأخير أو تعقيد.</p>
+      </div>
+      <div class="why-card rv d3">
+        <div class="num">03</div>
+        <h3>معرفة سوق أبها</h3>
+        <p>خبرة محلية بأحياء أبها وعسير وأسعار السوق تمكّنك من اتخاذ قرار عقاري صحيح.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sec" id="testimonials">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">آراء عملائنا</span>
+      <h2>ماذا يقولون عنّا</h2>
+    </div>
+    <div class="test-grid">
+      <div class="test rv d1">
+        <div class="q">”</div>
+        <p>تعامل راقٍ ومصداقية عالية. ساعدوني في تسويق عقاري ووجدت المشتري بوقت أسرع مما توقّعت.</p>
+        <div class="stars">★★★★★</div>
+        <div class="who">عميل — أبها</div>
+      </div>
+      <div class="test rv d2">
+        <div class="q">”</div>
+        <p>الاستشارة كانت صادقة ومفيدة قبل ما أشتري. وضّحوا لي كل التفاصيل بشفافية ووفّروا عليّ الكثير.</p>
+        <div class="stars">★★★★★</div>
+        <div class="who">عميل — عسير</div>
+      </div>
+      <div class="test rv d3">
+        <div class="q">”</div>
+        <p>أمانة في التعامل وسرعة في الرد. أنصح بهم لأي شخص يبحث عن مكتب عقاري موثوق في أبها.</p>
+        <div class="stars">★★★★★</div>
+        <div class="who">عميل — حي سلطان</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="sec" id="location" style="background:#f3f1ec">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">زورونا</span>
+      <h2>الموقع والدوام</h2>
+    </div>
+    <div class="loc-grid">
+      <div class="loc-info rv d1">
+        <h3>إثمار أبها العقارية</h3>
+        <div class="loc-row">
+          <div class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+          <div><b>العنوان</b><span>أبها — حي سلطان، منطقة عسير</span></div>
+        </div>
+        <div class="loc-row">
+          <div class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <div><b>ساعات العمل</b><span>السبت – الخميس · 9 صباحًا – 9 مساءً</span></div>
+        </div>
+        <div class="loc-row">
+          <div class="ri"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-1-.1-1.5-.4-2-.7-.4-.2-.7-.2-1 .1l-.9.9c-1.6-.9-2.8-2.1-3.6-3.6l.9-.9c.3-.3.3-.6.1-1-.3-.5-.6-1-.7-2-.1-.5-.5-.8-1-.8H6c-.6 0-1.1.5-1 1.2.3 5 4.4 9.1 9.4 9.4.7.1 1.2-.4 1.2-1v-1.6c0-.5-.3-.9-.8-1z"/></svg></div>
+          <div><b>للتواصل</b><span>عبر واتساب — اطلب استشارتك في أي وقت</span></div>
+        </div>
+        <a href="#book" class="btn btn-navy" style="margin-top:22px">احجز استشارتك الآن</a>
+      </div>
+      <div class="loc-map rv d2">
+        <iframe src="https://www.google.com/maps?q=أبها%20حي%20سلطان&output=embed" loading="lazy" title="موقع المكتب في أبها"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section class="sec book" id="book">
+  <div class="wrap book-grid">
+    <div class="book-copy">
+      <span class="eyebrow rv">طلب استشارة</span>
+      <h2 class="rv d1">ابدأ رحلتك العقارية معنا</h2>
+      <p class="rv d2">عبّئ النموذج وسنرد عليك عبر واتساب. سواء تبيع أو تشتري أو تبحث عن استشارة أو إدارة أملاك — نحن هنا لخدمتك في أبها.</p>
+      <div class="pts rv d3">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> ردّ سريع عبر واتساب</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> استشارة بلا التزام</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> معرفة محلية بسوق أبها</div>
+      </div>
+    </div>
+    <form class="form rv d2" id="bookForm" onsubmit="return false;">
+      <div class="fg">
+        <label for="f-name">الاسم</label>
+        <input type="text" id="f-name" placeholder="اكتب اسمك الكامل" />
+      </div>
+      <div class="fg">
+        <label for="f-type">نوع الطلب</label>
+        <select id="f-type">
+          <option value="بيع عقار">بيع عقار</option>
+          <option value="شراء عقار">شراء عقار</option>
+          <option value="تسويق عقاري">تسويق عقاري</option>
+          <option value="استشارة عقارية">استشارة عقارية</option>
+          <option value="إدارة أملاك">إدارة أملاك</option>
+        </select>
+      </div>
+      <div class="fg">
+        <label for="f-city">المدينة / الحي</label>
+        <input type="text" id="f-city" placeholder="مثال: أبها — حي سلطان" />
+      </div>
+      <div class="fg">
+        <label for="f-notes">ملاحظة</label>
+        <textarea id="f-notes" placeholder="تفاصيل إضافية عن طلبك..."></textarea>
+      </div>
+      <button type="button" class="btn btn-gold" id="sendBtn">
+        <svg viewBox="0 0 24 24" fill="currentColor" style="width:20px;height:20px"><path d="M17.5 14.4c-1-.1-1.5-.4-2-.7-.4-.2-.7-.2-1 .1l-.9.9c-1.6-.9-2.8-2.1-3.6-3.6l.9-.9c.3-.3.3-.6.1-1-.3-.5-.6-1-.7-2-.1-.5-.5-.8-1-.8H6c-.6 0-1.1.5-1 1.2.3 5 4.4 9.1 9.4 9.4.7.1 1.2-.4 1.2-1v-1.6c0-.5-.3-.9-.8-1z"/></svg>
+        أرسل عبر واتساب
+      </button>
+      <p class="hint">سيتم فتح واتساب برسالة جاهزة لإرسالها إلينا.</p>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a href="#home" class="brand"><span class="mark">إ</span><span style="color:#fff">إثمار أبها<small>للخدمات العقارية</small></span></a>
+        <p>مكتب عقاري في أبها — حي سلطان. تسويق واستشارات وبيع وشراء وإدارة أملاك وتطوير، بمصداقية ومعرفة محلية.</p>
+      </div>
+      <div class="foot-col">
+        <h4>روابط</h4>
+        <a href="#about">عن المكتب</a>
+        <a href="#services">خدماتنا</a>
+        <a href="#gallery">العقارات</a>
+        <a href="#why">لماذا إثمار</a>
+        <a href="#book">اطلب استشارة</a>
+      </div>
+      <div class="foot-col">
+        <h4>تواصل</h4>
+        <a href="https://wa.me/966501230101" target="_blank" rel="noopener">واتساب</a>
+        <a href="#location">أبها — حي سلطان</a>
+        <a href="#location">السبت – الخميس · 9ص – 9م</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> إثمار أبها العقارية. جميع الحقوق محفوظة.</span>
+      <span>تصميم الموقع: <a href="https://az212z.github.io/ali-design/#services" target="_blank" rel="noopener">وَقْع · علي</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a class="fab" href="https://wa.me/966501230101" target="_blank" rel="noopener" aria-label="واتساب">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.5 8.5 3.5 15.5c0 2.3.6 4.5 1.8 6.4L3 29l7.3-2.2c1.8 1 3.8 1.5 5.7 1.5 7 0 12.5-5.5 12.5-12.5S23 3 16 3zm0 22.7c-1.7 0-3.4-.5-4.9-1.4l-.4-.2-4.3 1.3 1.3-4.2-.3-.4c-1-1.6-1.5-3.4-1.5-5.3C5.7 9.8 10.3 5.3 16 5.3s10.3 4.5 10.3 10.2S21.7 25.7 16 25.7zm5.7-7.6c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-1.8-.9-3-1.6-4.2-3.6-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.3c.2.2 2.4 3.7 5.9 5.2.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2.1-.8 2.4-1.7.3-.8.3-1.5.2-1.7-.1-.1-.3-.2-.6-.4z"/></svg>
+</a>
+
+<script>
+(function(){
+  var WA="966501230101";
+  var header=document.getElementById('header');
+  var burger=document.getElementById('burger');
+  var menu=document.getElementById('menu');
+  var overlay=document.getElementById('overlay');
+
+  /* PRELOADER */
+  window.addEventListener('load',function(){
+    var pre=document.getElementById('pre');
+    pre.style.opacity='0';
+    setTimeout(function(){pre.style.display='none';},520);
+  });
+  /* fallback if load already fired */
+  setTimeout(function(){
+    var pre=document.getElementById('pre');
+    if(pre && pre.style.display!=='none'){pre.style.opacity='0';setTimeout(function(){pre.style.display='none';},520);}
+  },2500);
+
+  /* HEADER SCROLL */
+  function onScroll(){
+    if(window.scrollY>40)header.classList.add('scrolled');
+    else header.classList.remove('scrolled');
+    safetyReveal();
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+
+  /* MENU */
+  function closeMenu(){menu.classList.remove('open');overlay.classList.remove('show');burger.classList.remove('x');}
+  function toggleMenu(){
+    var open=menu.classList.toggle('open');
+    overlay.classList.toggle('show',open);
+    burger.classList.toggle('x',open);
+  }
+  burger.addEventListener('click',toggleMenu);
+  overlay.addEventListener('click',closeMenu);
+
+  /* REVEAL */
+  var io;
+  if('IntersectionObserver' in window){
+    io=new IntersectionObserver(function(es){
+      es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+    },{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+    document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+  } else {
+    document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in');});
+  }
+  function safetyReveal(){
+    document.querySelectorAll('.rv:not(.in)').forEach(function(el){
+      var r=el.getBoundingClientRect();
+      if(r.top < window.innerHeight*0.92){el.classList.add('in');}
+    });
+  }
+
+  /* reveal a target section fully */
+  function revealTarget(t){
+    t.querySelectorAll('.rv').forEach(function(el){el.classList.add('in');});
+    if(t.classList.contains('rv'))t.classList.add('in');
+  }
+
+  /* SMOOTH ANCHOR NAV with header offset */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click',function(ev){
+      var id=a.getAttribute('href');
+      if(id.length<2)return;
+      var t=document.querySelector(id);
+      if(!t)return;
+      ev.preventDefault();
+      closeMenu();
+      revealTarget(t);
+      var prev=document.documentElement.style.scrollBehavior;
+      document.documentElement.style.scrollBehavior='auto';
+      var off=(header.offsetHeight||70)+12;
+      var y=t.getBoundingClientRect().top+window.scrollY-off;
+      window.scrollTo(0,y);
+      document.documentElement.style.scrollBehavior=prev;
+      onScroll();
+    });
+  });
+
+  /* WHATSAPP FORM */
+  function sendWA(){
+    var name=(document.getElementById('f-name').value||'').trim();
+    var type=document.getElementById('f-type').value;
+    var city=(document.getElementById('f-city').value||'').trim();
+    var notes=(document.getElementById('f-notes').value||'').trim();
+    if(!name){alert('الرجاء كتابة الاسم قبل الإرسال.');document.getElementById('f-name').focus();return;}
+    var msg="السلام عليكم، حابة أطلب:\n"+
+            "الاسم: "+name+"\n"+
+            "الطلب: "+type+"\n"+
+            "المدينة: "+(city||'—')+"\n"+
+            "ملاحظة: "+(notes||'—');
+    var url="https://wa.me/"+WA+"?text="+encodeURIComponent(msg);
+    window.open(url,'_blank');
+  }
+  document.getElementById('sendBtn').addEventListener('click',sendWA);
+
+  /* YEAR */
+  document.getElementById('year').textContent=new Date().getFullYear();
+
+  /* reveal #book + hero on load (avoid blank/faded) */
+  window.addEventListener('load',function(){
+    revealTarget(document.getElementById('home'));
+    revealTarget(document.getElementById('book'));
+    safetyReveal();
+    onScroll();
+    if(location.hash){var t=document.querySelector(location.hash);if(t)revealTarget(t);}
+  });
+})();
+</script>
+</body>
+</html>
